@@ -1,0 +1,28 @@
+# Descargas pesadas y artefactos de ejecución (cada entregable)
+**/cache/
+**/evidence/
+**/state/
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Credenciales (nunca al repo)
+.env
+*.key
+*.pem
+*password*
+
+# Sistema
+Thumbs.db
+.DS_Store
+~$*.docx
