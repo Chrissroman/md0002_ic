@@ -2,10 +2,6 @@
 **/cache/
 **/evidence/
 **/state/
-*.iso
-*.vdi
-*.vmdk
-*.ova
 *.log
 
 # Python
