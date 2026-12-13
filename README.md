@@ -30,6 +30,9 @@ md002_ic/
 │
 ├── figures/                                        # Capturas y diagramas generados
 │
+├── tasks/                                          # Tareas de sesión (S{n}T{m})
+│   └── S4T2_docker_httpd/                          # Apache httpd en Docker (Dockerfile + HTML)
+│
 ├── submissions/                                    # Archivos enviados a plataforma
 │   └── 261122_christian.roman.docx                # E01 enviado
 │
@@ -39,7 +42,7 @@ md002_ic/
 
 Diferencias respecto a `md004_ha_dv`: no hay `data/` ni `notebooks/` (la asignatura no trabaja con datasets ni notebooks) ni `requirements.txt` (sin dependencias de Python). Tampoco hay carpeta para modelos de Power BI.
 
-Las tareas de cada sesión se resuelven en Notion y no tienen artefactos en este repositorio por ahora.
+Las tareas de cada sesión se resuelven en Notion; solo las que generan artefactos (código, Dockerfile, etc.) viven en tasks/S{n}T{m}_nombre/.
 
 ## 🗂️ Contenido de la Asignatura
 
@@ -119,6 +122,7 @@ Media actual: **10/10** *(E01: 10)*
 - **22/11/2026**: E01 - Documento redactado (`261122_christian.roman.docx`)
 - **28/11/2026**: E01 calificado con **10/10**
 - **28/11/2026**: Reestructuración del repositorio según `md004_ha_dv`: carpetas `deliverables/`, `figures/` y `submissions/`; README reescrito
+- **28/11/2026**: S4T2 - Apache httpd en Docker con el HTML del E01 (tasks/S4T2_docker_httpd/)
 
 ## 📝 Notas
 
