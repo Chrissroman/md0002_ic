@@ -13,6 +13,8 @@ Los archivos en este repositorio siguen una nomenclatura específica:
 - **E{n}**: Entregable {n}
 - **S{n}T{m}**: Sesión {n}, Tarea {m} (referencia para las tareas que se resuelvan en el futuro)
 
+Los archivos fuente de cada entregable se agrupan en `deliverables/e{nn}/`.
+
 **Documento entregado a plataforma**: `[AAMMDD]_[login].docx`
 
 **Ejemplo**: `261122_christian.roman.docx`
@@ -25,8 +27,15 @@ Los archivos en este repositorio siguen una nomenclatura específica:
 ```
 md002_ic/
 │
-├── deliverables/                                   # Entregables finales (fuente)
-│   └── 261122_christian.roman.docx                # E01 - VM Fedora + Apache
+├── deliverables/                                   # Archivos fuente por entregable
+│   ├── e01/
+│   │   └── 261122_christian.roman.docx             # E01 - VM Fedora + Apache
+│   └── e02/
+│       ├── Dockerfile                              # Fedora + Apache
+│       ├── docker-compose.yml                      # Construcción y ejecución
+│       ├── html/index.html                         # Página web
+│       ├── README.md                               # Instrucciones de uso
+│       └── versions.md                             # Versiones del entorno
 │
 ├── figures/                                        # Capturas y diagramas generados
 │
@@ -87,14 +96,14 @@ Primer entregable de la asignatura, enviado a plataforma (eStudy).
 **Pruebas de validación**: arranque de la VM con red y `dnf`; `curl http://localhost` dentro de la VM; acceso extremo a extremo desde Windows en `http://localhost:8080`.
 
 **Formatos disponibles**:
-- 📄 Documento fuente: `deliverables/261122_christian.roman.docx`
+- 📄 Documento fuente: `deliverables/e01/261122_christian.roman.docx`
 - 📄 Documento enviado: `submissions/261122_christian.roman.docx`
 
 **Fecha de envío**: 22 de noviembre de 2026
 
-### E02 - Contenedores y Orquestadores 🔜
+### E02 - Contenedores y Orquestadores 🚧
 
-Plan de desarrollo en Notion (Sesión 6, Tema 2). Pendiente.
+En desarrollo. El servidor Apache y su configuración Docker están en `deliverables/e02/`; el plan de desarrollo está en Notion (Sesión 6, Tema 2).
 
 Instrucciones para ejecutar el servidor: [README de E02](deliverables/e02/README.md).
 
@@ -113,7 +122,7 @@ Plan de desarrollo en Notion (Sesión 8, Tema 3). Pendiente.
 | Entregable | Estado | Fecha Envío | Evaluación |
 |------------|--------|-------------|------------|
 | E01 - VM Fedora + Apache | ✅ Enviado | 22/11/2026 | ✅ 10/10 |
-| E02 - Contenedores y Orquestadores | 🔜 Próximo | - | - |
+| E02 - Contenedores y Orquestadores | 🚧 En desarrollo | - | - |
 | E03 - Servicios de Datos en la Nube | 🔜 Próximo | - | - |
 
 Media actual: **10/10** *(E01: 10)*
