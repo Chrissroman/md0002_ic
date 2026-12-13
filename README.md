@@ -96,6 +96,8 @@ Primer entregable de la asignatura, enviado a plataforma (eStudy).
 
 Plan de desarrollo en Notion (Sesión 6, Tema 2). Pendiente.
 
+Instrucciones para ejecutar el servidor: [README de E02](deliverables/e02/README.md).
+
 ### E03 - Servicios de Datos en la Nube 🔜
 
 Plan de desarrollo en Notion (Sesión 8, Tema 3). Pendiente.
